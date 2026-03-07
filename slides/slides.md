@@ -81,87 +81,6 @@
 + today's parable is Jesus' **reply**:
   + don't be so **sure** you're going to be at that feast!
 
-******
-[15](# "ref")
-When one of those who reclined at table <br>
-with him heard these things, he said to him,
-
-“Blessed is everyone who will <br>
-eat bread in the kingdom of God!”
-
-[Luke 14:15-24 (ESV) (p.1/6)](# "ref")
-
-******
-[16](# "ref")
-But he said to him, “A man once gave <br>
-a great banquet and invited many.
-
-[17](# "ref")
-And at the time for the banquet <br>
-he sent his servant to say <br>
-to those who had been invited,
-
-‘Come, for everything is now ready.’
-
-[Luke 14:15-24 (ESV) (p.2/6)](# "ref")
-
-******
-[18](# "ref")
-But they all alike began to make excuses.
-
-The first said to him, ‘I have bought a field, <br>
-and I must go out and see it.<br>
-Please have me excused.’
-
-[19](# "ref")
-And another said, ‘I have bought <br>
-five yoke of oxen, and I go to examine them. <br>
-Please have me excused.’
-
-[Luke 14:15-24 (ESV) (p.3/6)](# "ref")
-
-******
-[20](# "ref")
-And another said, ‘I have married a wife,<br>
-and therefore I cannot come.’
-
-[21](# "ref")
-So the servant came<br>
-and reported these things to his master.
-
-Then the master of the house became angry<br>
-and said to his servant,
-
-[Luke 14:15-24 (ESV) (p.4/6)](# "ref")
-
-******
-‘Go out quickly <br>
-to the streets and lanes of the city,
-
-and bring in the poor and crippled <br>
-and blind and lame.’
-
-[22](# "ref")
-And the servant said,<br>
-‘Sir, what you commanded has been done,<br>
-and still there is room.’
-
-[Luke 14:15-24 (ESV) (p.5/6)](# "ref")
-
-******
-[23](# "ref")
-And the master said to the servant,<br>
-‘Go out to the highways and hedges
-
-and compel people to come in,<br>
-that my house may be filled.
-
-[24](# "ref")
-For I tell you, none of those men<br>
-who were invited shall taste my banquet.’”
-
-[Luke 14:15-24 (ESV) (p.6/6)](# "ref")
-
 ---
 <!-- .slide: <%= bg("unsplash-uhlTPoH2Eb0-banquet_dish_table.jpg") %> id="outline" class="outline" -->
 ## [Lk14:](# "ref") Parable of the Banquet
@@ -249,7 +168,6 @@ prepared as a **bride** adorned for her husband.
 
 ---
 <!-- .slide: <%= bg("unsplash-cynn7cTgOCU-bright_clouds.jpg") %> -->
-[3](# "ref")
 And I heard <br>
 a loud voice from the throne saying,
 
@@ -270,7 +188,6 @@ as **their God**.
 
 ---
 <!-- .slide: <%= bg("unsplash-cynn7cTgOCU-bright_clouds.jpg") %> -->
-[4](# "ref")
 He will wipe away every **tear** from their eyes,
 
 and **death** shall be no more,<br>
@@ -332,12 +249,10 @@ for the **former** things have passed away.”
 and I must go out and see it.<br>
 Please have me **excused**."
 
-[19](# "ref")
-"I have bought five yoke of **oxen**, <br>
+... "I have bought five yoke of **oxen**, <br>
 and I go to examine them."
 
-[20](# "ref")
-"I have **married** a wife, <br>
+... "I have **married** a wife, <br>
 and therefore I **cannot** come."
 
 [Luke 14:18-20 (ESV)](# "ref")
@@ -364,7 +279,6 @@ They paid **no attention** and went off, <br>
 one to his **farm**, <br>
 another to his **business**, 
 
-[6](# "ref")
 while the rest **seized** his servants, <br>
 treated them **shamefully**, <br>
 and **killed** them.
@@ -544,7 +458,6 @@ But when the king came in <br>
 to look at the **guests**, he saw there <br>
 a man who had no **wedding garment**. 
 
-[12](# "ref")
 And he said to him, <br>
 "Friend, how did you **get in** here <br>
 without a **wedding garment**?"<br>
@@ -555,7 +468,6 @@ And he was **speechless**.
 
 ---
 <!-- .slide: <%= bg("unsplash-xCdFXXoZkJc-dark_sky.jpg") %> -->
-[13](# "ref")
 Then the king said to the attendants,
 
 "**Bind** him hand and foot and <br>
@@ -585,7 +497,6 @@ In that place there will be<br>
 
 ---
 <!-- .slide: <%= bg("unsplash-3Kv48NS4WUU-road_forest_light.jpg") %> -->
-[14](# "ref")
 For many are **called**, <br>
 but few are **chosen**.
 
